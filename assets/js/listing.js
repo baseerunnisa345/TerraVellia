@@ -12,8 +12,8 @@
       '<span class="card-thumb"><img src="' + a.hero + '" alt="' + esc(a.heroAlt) +
       '" width="500" height="750" loading="lazy" decoding="async">' +
       '<span class="card-num">' + a.count + " Ideas</span></span>" +
-      '<span class="card-body"><span class="card-cat">' + esc(a.categoryName || a.category) +
-      "</span><h3>" + esc(a.title) + "</h3></span></a>";
+      '<div class="card-body"><span class="card-cat">' + esc(a.categoryName || a.category) +
+      "</span><h3>" + esc(a.title) + "</h3></div></a>";
     return el;
   }
   function esc(s) {

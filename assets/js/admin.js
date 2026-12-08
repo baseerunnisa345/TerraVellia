@@ -374,7 +374,7 @@
     var related = S.related.map(function (slug) {
       var a = (ARTICLES.articles || []).filter(function (x) { return x.slug === slug; })[0];
       if (!a) return "";
-      return '<article class="card"><a class="card-link" href="/articles/' + a.slug + '/"><span class="card-thumb"><img src="' + a.hero + '" alt="' + esc(a.heroAlt) + '" width="500" height="750" loading="lazy" decoding="async"><span class="card-num">' + a.count + ' Ideas</span></span><span class="card-body"><span class="card-cat">' + esc(catName(a.category)) + "</span><h3>" + esc(a.title) + "</h3></span></a></article>";
+      return '<article class="card"><a class="card-link" href="/articles/' + a.slug + '/"><span class="card-thumb"><img src="' + a.hero + '" alt="' + esc(a.heroAlt) + '" width="500" height="750" loading="lazy" decoding="async"><span class="card-num">' + a.count + ' Ideas</span></span><div class="card-body"><span class="card-cat">' + esc(catName(a.category)) + "</span><h3>" + esc(a.title) + "</h3></div></a></article>";
     }).join("");
     var ld = {
       "@context": "https://schema.org", "@type": "Article",
@@ -555,7 +555,7 @@
     return '<!-- LISTING:START -->\n<article class="card"><a class="card-link" href="/articles/' + a.slug + '/">' +
       '<span class="card-thumb"><img src="' + a.hero + '" alt="' + esc(a.heroAlt) + '" width="500" height="750" loading="lazy" decoding="async">' +
       '<span class="card-num">' + a.count + ' Ideas</span></span>' +
-      '<span class="card-body"><span class="card-cat">' + esc(catName(a.category)) + "</span><h3>" + esc(a.title) + "</h3></span></a></article>\n<!-- LISTING:END -->";
+      '<div class="card-body"><span class="card-cat">' + esc(catName(a.category)) + "</span><h3>" + esc(a.title) + "</h3></div></a></article>\n<!-- LISTING:END -->";
   }
 
   /* ===== PREVIEW & DRAFTS ===== */
