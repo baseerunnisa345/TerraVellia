@@ -1,309 +1,429 @@
 {
-  "site": {
-    "name": "TerraVellia",
-    "url": "https://gardening.bilalmania.com"
+ "site": {
+  "name": "TerraVellia",
+  "url": "https://gardening.bilalmania.com"
+ },
+ "categories": [
+  {
+   "slug": "vegetable-gardening",
+   "name": "Vegetable Gardening",
+   "intro": "Growing your own vegetables is one of the most satisfying things a garden can offer. These ideas cover sunny beds, shady corners, small balconies and big backyards, with practical advice on soil health, compost, sunlight, plant spacing, watering and sowing times. You will find layouts for tomatoes, leafy greens, root vegetables and beans, plus crop rotation and succession sowing, and natural ways to keep pests down without chemicals. Whether you plant your first lettuce or plan a full kitchen garden, start here and grow food you will love to eat."
   },
-  "categories": [
-    {
-      "slug": "vegetable-gardening",
-      "name": "Vegetable Gardening",
-      "intro": "Growing your own vegetables is one of the most satisfying things a garden can offer. These ideas cover sunny beds, shady corners, small balconies and big backyards, with practical advice on soil health, compost, sunlight, plant spacing, watering and sowing times. You will find layouts for tomatoes, leafy greens, root vegetables and beans, plus crop rotation and succession sowing, and natural ways to keep pests down without chemicals. Whether you plant your first lettuce or plan a full kitchen garden, start here and grow food you will love to eat."
-    },
-    {
-      "slug": "container-gardening",
-      "name": "Container Gardening",
-      "intro": "No yard? No problem. Container gardening lets you grow herbs, vegetables and flowers on a balcony, patio, doorstep or sunny windowsill. These ideas show which pots, potting mix, compost and drainage work best — never garden soil in pots — how often to water, and how to group plants that like the same sunlight and soil. From self-watering planters to stacked strawberry towers, you will find practical, low-cost ways to start growing today, even if all you have is one sunny corner."
-    },
-    {
-      "slug": "raised-beds",
-      "name": "Raised Beds",
-      "intro": "Raised beds give you better soil, better drainage and a garden that is easier on your back. These ideas cover cedar, stone and recycled-material beds in every size, plus layouts for vegetables, herbs and flowers. You will learn how deep to build, what compost-rich soil mix to fill beds with, and how to arrange plants — spacing, sunlight, watering and companion planting — so every inch earns its keep. Whether you have a tiny courtyard or a full backyard, a raised bed is the fastest way to a productive garden."
-    },
-    {
-      "slug": "herb-gardens",
-      "name": "Herb Gardens",
-      "intro": "Fresh herbs turn ordinary cooking into something special, and they are among the easiest plants to grow. These ideas cover windowsill pots in full sunlight, kitchen-door herb spirals, shady mint patches and full herb beds, with tips on soil, watering, pruning and harvesting so your plants stay productive all season. Grow basil, rosemary, mint, parsley and more — learn which herbs are perennial, which need re-sowing each spring, and how to dry or freeze the harvest for winter cooking."
-    },
-    {
-      "slug": "flower-beds",
-      "name": "Flower Beds",
-      "intro": "Flower beds are where a garden shows its personality. These ideas mix colour, height and bloom season so your beds look good from spring to autumn, with planting plans for borders in full sunlight, shady corners and pollinator-friendly spaces. You will find combinations that work in real soil, compost and real weather — perennials for structure, annuals for instant colour — plus deadheading, watering and simple care routines that keep blooms coming. Start with one bed, and let the colour spread from there."
-    },
-    {
-      "slug": "indoor-plants",
-      "name": "Indoor Plants",
-      "intro": "Indoor plants bring life to every room, clean the air and ask for very little in return. These ideas cover low-light survivors, statement floor plants, trailing vines for shelves and easy-care collections for beginners. You will learn which plants suit each room, how much light, water and humidity they need, when to repot and propagate, and how to spot trouble early — yellow leaves, root rot and pests. Whether you want one hardy plant or a full indoor jungle, there is a green companion here for your home."
-    },
-    {
-      "slug": "seasonal-planting-guides",
-      "name": "Seasonal Planting Guides",
-      "intro": "Good gardens follow the seasons. These guides tell you what to plant, sow and harvest in spring, summer, autumn and winter, so you always know what to do next. You will find month-by-month checklists, last frost dates explained simply, hardiness zones and sowing calendars, and succession sowing ideas for keeping colour and food coming all year. Follow the season, work with your climate, and your garden will reward you in every month of the year."
-    }
-  ],
-  "articles": [
-    {
-      "slug": "christmas-container-planter-ideas",
-      "title": "30 Christmas Container Planter Ideas",
-      "metaDescription": "30 Christmas container planter ideas for porches and balconies — evergreen planters, poinsettia, hellebore, rosemary trees and frost-proof pots.",
-      "category": "container-gardening",
-      "count": 30,
-      "hero": "/assets/img/christmas-container-planter-ideas/01-classic-evergreen-urn-with-red-berries.webp",
-      "heroAlt": "Classic evergreen urn with red berries and pinecones on a front porch",
-      "published": "2026-11-18",
-      "modified": "2026-11-18",
-      "featured": false
-    },
-    {
-      "slug": "january-garden-planning-ideas",
-      "title": "30 January Garden Planning Ideas",
-      "metaDescription": "30 January garden planning ideas for the new year — what to sow indoors, prune, plan crop rotation and start seeds for spring.",
-      "category": "seasonal-planting-guides",
-      "count": 30,
-      "hero": "/assets/img/january-garden-planning-ideas/01-sketch-your-2027-garden-plan-on-paper.webp",
-      "heroAlt": "Hand-drawn garden plan sketch for the new year with beds and paths",
-      "published": "2026-11-18",
-      "modified": "2026-11-18",
-      "featured": false
-    },
-    {
-      "slug": "winter-vegetable-gardening-ideas",
-      "title": "30 Winter Vegetable Gardening Ideas",
-      "metaDescription": "30 winter vegetable gardening ideas — kale, spinach, leeks and garlic with cold frames, row covers, mulch and soil care for cold months.",
-      "category": "vegetable-gardening",
-      "count": 30,
-      "hero": "/assets/img/winter-vegetable-gardening-ideas/01-kale-that-sweetens-after-frost.webp",
-      "heroAlt": "Kale and leeks growing in a winter vegetable garden with frost",
-      "published": "2026-11-22",
-      "modified": "2026-11-22",
-      "featured": false
-    },
-    {
-      "slug": "protect-plants-from-frost",
-      "title": "23 Ways to Protect Plants From Frost",
-      "metaDescription": "23 ways to protect plants from frost — fleece, cloches, mulch, cold frames and moving pots, with hardiness zone and last frost date advice.",
-      "category": "seasonal-planting-guides",
-      "count": 23,
-      "hero": "/assets/img/protect-plants-from-frost/01-horticultural-fleece-draped-loosely.webp",
-      "heroAlt": "Tender plants wrapped in horticultural fleece against frost in a winter garden",
-      "published": "2026-11-22",
-      "modified": "2026-11-22",
-      "featured": false
-    },
-    {
-      "slug": "spring-bulbs-to-plant-in-winter",
-      "title": "29 Spring Bulbs to Plant in Winter",
-      "metaDescription": "29 spring bulbs to plant in winter — tulips, daffodils, crocus and alliums, with planting depth, drainage and lasagne layering tips.",
-      "category": "flower-beds",
-      "count": 29,
-      "hero": "/assets/img/spring-bulbs-to-plant-in-winter/01-tulips-in-a-sunny-border.webp",
-      "heroAlt": "Tulip bulbs planted in a sunny border for spring colour",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "forcing-bulbs-indoors-winter",
-      "title": "23 Bulbs to Force Indoors This Winter",
-      "metaDescription": "23 bulbs to force indoors this winter — paperwhites, amaryllis, hyacinths and tulips, with chilling hours, forcing vases and bloom timing.",
-      "category": "indoor-plants",
-      "count": 23,
-      "hero": "/assets/img/forcing-bulbs-indoors-winter/01-paperwhites-in-pebbles-and-water.webp",
-      "heroAlt": "Amaryllis and paperwhite bulbs forced indoors in pots and glass vases",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "winter-pruning-guide",
-      "title": "28 Winter Pruning Ideas for a Healthier Garden",
-      "metaDescription": "28 winter pruning ideas for a healthier garden — dormant pruning for fruit trees, roses and shrubs, with clean cuts, sharp tools and frost timing.",
-      "category": "seasonal-planting-guides",
-      "count": 28,
-      "hero": "/assets/img/winter-pruning-guide/01-why-winter-is-the-best-time-to-prune.webp",
-      "heroAlt": "Gardener pruning an apple tree with secateurs in a dormant winter garden",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "feeding-birds-in-winter-garden",
-      "title": "26 Ways to Feed Birds in Your Winter Garden",
-      "metaDescription": "26 ways to feed birds in your winter garden — sunflower hearts, suet, fat balls, mealworms and nyjer seed, plus feeders, water and shelter.",
-      "category": "seasonal-planting-guides",
-      "count": 26,
-      "hero": "/assets/img/feeding-birds-in-winter-garden/01-sunflower-hearts-in-a-tube-feeder.webp",
-      "heroAlt": "Garden birds feeding on sunflower hearts and fat balls in a winter garden",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "winter-sowing-seeds",
-      "title": "30 Winter Sowing Seed Ideas",
-      "metaDescription": "30 winter sowing seed ideas — milk jug greenhouses, cold stratification, hardy annuals and vegetables sown in winter.",
-      "category": "vegetable-gardening",
-      "count": 30,
-      "hero": "/assets/img/winter-sowing-seeds/01-milk-jug-mini-greenhouses.webp",
-      "heroAlt": "Milk jugs used as mini greenhouses for winter sowing seeds",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "seed-starting-indoors-winter",
-      "title": "26 Seeds to Start Indoors This Winter",
-      "metaDescription": "26 seeds to start indoors this winter — tomatoes, chillies, sweet peas and leeks, with grow lights and seed trays for strong seedlings.",
-      "category": "vegetable-gardening",
-      "count": 26,
-      "hero": "/assets/img/seed-starting-indoors-winter/01-a-sunny-windowsill-seed-station.webp",
-      "heroAlt": "Seed trays of young seedlings growing indoors under grow lights",
-      "published": "2026-11-23",
-      "modified": "2026-11-23",
-      "featured": false
-    },
-    {
-      "slug": "february-garden-planning-ideas",
-      "title": "30 February Garden Planning Ideas",
-      "metaDescription": "30 February garden planning ideas — seed orders, sowing calendars, soil tests and pruning deadlines, with last frost date advice.",
-      "category": "seasonal-planting-guides",
-      "count": 30,
-      "hero": "/assets/img/february-garden-planning-ideas/01-chase-missing-seed-orders.webp",
-      "heroAlt": "February garden planning notebook with seed packets and a sowing calendar",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "salad-leaves-indoors-winter",
-      "title": "30 Salad Leaves to Grow Indoors This Winter",
-      "metaDescription": "30 salad leaves to grow indoors this winter — lettuce, rocket, spinach, mizuna and cut-and-come-again leaves on a sunny windowsill.",
-      "category": "vegetable-gardening",
-      "count": 30,
-      "hero": "/assets/img/salad-leaves-indoors-winter/01-a-sunny-windowsill-salad-station.webp",
-      "heroAlt": "Salad leaves growing indoors on a sunny windowsill in winter",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "microgreens-indoors-winter",
-      "title": "29 Microgreens to Grow Indoors This Winter",
-      "metaDescription": "29 microgreens to grow indoors this winter — radish, broccoli, pea shoots and sunflower in trays, with misting and harvest tips.",
-      "category": "vegetable-gardening",
-      "count": 29,
-      "hero": "/assets/img/microgreens-indoors-winter/01-radish-microgreens-in-seven-days.webp",
-      "heroAlt": "Microgreen trays with radish, broccoli and pea shoots growing on a windowsill",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "sprouts-indoors-winter",
-      "title": "29 Sprouts to Grow Indoors This Winter",
-      "metaDescription": "29 sprouts to grow indoors this winter — alfalfa, mung bean, lentil and radish in a jar, with soaking, rinsing and food-safety tips.",
-      "category": "vegetable-gardening",
-      "count": 29,
-      "hero": "/assets/img/sprouts-indoors-winter/01-alfalfa-sprouts-in-a-jar.webp",
-      "heroAlt": "Sprout jars with alfalfa, mung bean and lentil sprouts on a kitchen shelf",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "winter-composting-ideas",
-      "title": "30 Winter Composting Ideas",
-      "metaDescription": "30 winter composting ideas to keep your heap alive in the cold — insulation, browns, hot composting, bokashi, wormeries and a spring restart.",
-      "category": "seasonal-planting-guides",
-      "count": 30,
-      "hero": "/assets/img/winter-composting-ideas/01-why-compost-slows-down-in-winter.webp",
-      "heroAlt": "A compost heap insulated with straw bales in a winter garden",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "winter-greenhouse-gardening-ideas",
-      "title": "30 Winter Greenhouse Gardening Ideas",
-      "metaDescription": "30 winter greenhouse gardening ideas — insulation, heating, ventilation, watering and what to grow in an unheated or heated greenhouse.",
-      "category": "seasonal-planting-guides",
-      "count": 30,
-      "hero": "/assets/img/winter-greenhouse-gardening-ideas/01-how-an-unheated-greenhouse-works-in-winter.webp",
-      "heroAlt": "An unheated greenhouse with winter salads and tender plants under glass",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "cold-frame-gardening-ideas-winter",
-      "title": "30 Cold Frame Gardening Ideas for Winter",
-      "metaDescription": "30 cold frame gardening ideas for winter — build a frame, insulate the lid, ventilate on sunny days, and grow salads and herbs through the cold.",
-      "category": "raised-beds",
-      "count": 30,
-      "hero": "/assets/img/cold-frame-gardening-ideas-winter/01-how-a-cold-frame-works-in-winter.webp",
-      "heroAlt": "A wooden cold frame with a glass lid sheltering winter salads",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "drying-herbs-for-winter",
-      "title": "28 Ways to Dry Herbs for Winter",
-      "metaDescription": "28 ways to dry herbs for winter — air drying, dehydrator and oven methods for basil, mint, rosemary and thyme, plus storage that keeps flavour.",
-      "category": "herb-gardens",
-      "count": 28,
-      "hero": "/assets/img/drying-herbs-for-winter/01-hang-small-bundles-upside-down.webp",
-      "heroAlt": "Herb bundles hanging upside down to dry in a warm kitchen",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "freezing-fresh-herbs",
-      "title": "30 Ways to Freeze Fresh Herbs",
-      "metaDescription": "30 ways to freeze fresh herbs — ice cube trays, olive oil and butter cubes, blanching and vacuum sealing, plus storage that keeps flavour.",
-      "category": "herb-gardens",
-      "count": 30,
-      "hero": "/assets/img/freezing-fresh-herbs/01-freeze-herbs-in-water-ice-cubes.webp",
-      "heroAlt": "Fresh herbs frozen in ice cube trays ready for winter cooking",
-      "published": "2026-11-24",
-      "modified": "2026-11-24",
-      "featured": false
-    },
-    {
-      "slug": "what-to-plant-in-march",
-      "title": "What to Plant in March: 29 Ideas",
-      "metaDescription": "What to plant in March — 29 ideas for vegetables, herbs, flowers, summer bulbs and fruit, with direct sowing, indoor starts and frost tips.",
-      "category": "seasonal-planting-guides",
-      "count": 29,
-      "hero": "/assets/img/what-to-plant-in-march/01-sow-peas-direct-in-march-soil.webp",
-      "heroAlt": "March garden beds with new seedlings and sowing rows",
-      "published": "2026-11-25",
-      "modified": "2026-11-25",
-      "featured": false
-    },
-    {
-      "slug": "what-to-plant-in-december",
-      "title": "30 December Garden Planting Ideas",
-      "metaDescription": "30 December garden planting ideas — what to sow and plant in December by zone: garlic, tulips, pansies, bare-root fruit and winter herbs.",
-      "category": "seasonal-planting-guides",
-      "count": 30,
-      "hero": "/assets/img/what-to-plant-in-december/01-last-garlic-cloves-of-the-year.webp",
-      "heroAlt": "Garlic cloves and tulip bulbs ready for planting in December",
-      "published": "2026-11-22",
-      "modified": "2026-11-22",
-      "featured": false
-    },
-    {
-      "slug": "indoor-winter-herb-garden-ideas",
-      "title": "27 Indoor Winter Herb Garden Ideas",
-      "metaDescription": "27 indoor winter herb garden ideas — basil, rosemary, mint and chives on a sunny windowsill, with grow lights, watering and harvesting tips.",
-      "category": "herb-gardens",
-      "count": 27,
-      "hero": "/assets/img/indoor-winter-herb-garden-ideas/01-sunny-windowsill-basil-row.webp",
-      "heroAlt": "Basil plants growing in a row on a sunny kitchen windowsill",
-      "published": "2026-12-14",
-      "modified": "2026-12-14",
-      "featured": false
-    }
-  ]
+  {
+   "slug": "container-gardening",
+   "name": "Container Gardening",
+   "intro": "No yard? No problem. Container gardening lets you grow herbs, vegetables and flowers on a balcony, patio, doorstep or sunny windowsill. These ideas show which pots, potting mix, compost and drainage work best — never garden soil in pots — how often to water, and how to group plants that like the same sunlight and soil. From self-watering planters to stacked strawberry towers, you will find practical, low-cost ways to start growing today, even if all you have is one sunny corner."
+  },
+  {
+   "slug": "raised-beds",
+   "name": "Raised Beds",
+   "intro": "Raised beds give you better soil, better drainage and a garden that is easier on your back. These ideas cover cedar, stone and recycled-material beds in every size, plus layouts for vegetables, herbs and flowers. You will learn how deep to build, what compost-rich soil mix to fill beds with, and how to arrange plants — spacing, sunlight, watering and companion planting — so every inch earns its keep. Whether you have a tiny courtyard or a full backyard, a raised bed is the fastest way to a productive garden."
+  },
+  {
+   "slug": "herb-gardens",
+   "name": "Herb Gardens",
+   "intro": "Fresh herbs turn ordinary cooking into something special, and they are among the easiest plants to grow. These ideas cover windowsill pots in full sunlight, kitchen-door herb spirals, shady mint patches and full herb beds, with tips on soil, watering, pruning and harvesting so your plants stay productive all season. Grow basil, rosemary, mint, parsley and more — learn which herbs are perennial, which need re-sowing each spring, and how to dry or freeze the harvest for winter cooking."
+  },
+  {
+   "slug": "flower-beds",
+   "name": "Flower Beds",
+   "intro": "Flower beds are where a garden shows its personality. These ideas mix colour, height and bloom season so your beds look good from spring to autumn, with planting plans for borders in full sunlight, shady corners and pollinator-friendly spaces. You will find combinations that work in real soil, compost and real weather — perennials for structure, annuals for instant colour — plus deadheading, watering and simple care routines that keep blooms coming. Start with one bed, and let the colour spread from there."
+  },
+  {
+   "slug": "indoor-plants",
+   "name": "Indoor Plants",
+   "intro": "Indoor plants bring life to every room, clean the air and ask for very little in return. These ideas cover low-light survivors, statement floor plants, trailing vines for shelves and easy-care collections for beginners. You will learn which plants suit each room, how much light, water and humidity they need, when to repot and propagate, and how to spot trouble early — yellow leaves, root rot and pests. Whether you want one hardy plant or a full indoor jungle, there is a green companion here for your home."
+  },
+  {
+   "slug": "seasonal-planting-guides",
+   "name": "Seasonal Planting Guides",
+   "intro": "Good gardens follow the seasons. These guides tell you what to plant, sow and harvest in spring, summer, autumn and winter, so you always know what to do next. You will find month-by-month checklists, last frost dates explained simply, hardiness zones and sowing calendars, and succession sowing ideas for keeping colour and food coming all year. Follow the season, work with your climate, and your garden will reward you in every month of the year."
+  }
+ ],
+ "articles": [
+  {
+   "slug": "christmas-container-planter-ideas",
+   "title": "30 Christmas Container Planter Ideas",
+   "metaDescription": "30 Christmas container planter ideas for porches and balconies — evergreen planters, poinsettia, hellebore, rosemary trees and frost-proof pots.",
+   "category": "container-gardening",
+   "count": 30,
+   "hero": "/assets/img/christmas-container-planter-ideas/01-classic-evergreen-urn-with-red-berries.webp",
+   "heroAlt": "Classic evergreen urn with red berries and pinecones on a front porch",
+   "published": "2026-11-18",
+   "modified": "2026-11-18",
+   "featured": false
+  },
+  {
+   "slug": "january-garden-planning-ideas",
+   "title": "30 January Garden Planning Ideas",
+   "metaDescription": "30 January garden planning ideas for the new year — what to sow indoors, prune, plan crop rotation and start seeds for spring.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/january-garden-planning-ideas/01-sketch-your-2027-garden-plan-on-paper.webp",
+   "heroAlt": "Hand-drawn garden plan sketch for the new year with beds and paths",
+   "published": "2026-11-18",
+   "modified": "2026-11-18",
+   "featured": false
+  },
+  {
+   "slug": "winter-vegetable-gardening-ideas",
+   "title": "30 Winter Vegetable Gardening Ideas",
+   "metaDescription": "30 winter vegetable gardening ideas — kale, spinach, leeks and garlic with cold frames, row covers, mulch and soil care for cold months.",
+   "category": "vegetable-gardening",
+   "count": 30,
+   "hero": "/assets/img/winter-vegetable-gardening-ideas/01-kale-that-sweetens-after-frost.webp",
+   "heroAlt": "Kale and leeks growing in a winter vegetable garden with frost",
+   "published": "2026-11-22",
+   "modified": "2026-11-22",
+   "featured": false
+  },
+  {
+   "slug": "protect-plants-from-frost",
+   "title": "23 Ways to Protect Plants From Frost",
+   "metaDescription": "23 ways to protect plants from frost — fleece, cloches, mulch, cold frames and moving pots, with hardiness zone and last frost date advice.",
+   "category": "seasonal-planting-guides",
+   "count": 23,
+   "hero": "/assets/img/protect-plants-from-frost/01-horticultural-fleece-draped-loosely.webp",
+   "heroAlt": "Tender plants wrapped in horticultural fleece against frost in a winter garden",
+   "published": "2026-11-22",
+   "modified": "2026-11-22",
+   "featured": false
+  },
+  {
+   "slug": "spring-bulbs-to-plant-in-winter",
+   "title": "29 Spring Bulbs to Plant in Winter",
+   "metaDescription": "29 spring bulbs to plant in winter — tulips, daffodils, crocus and alliums, with planting depth, drainage and lasagne layering tips.",
+   "category": "flower-beds",
+   "count": 29,
+   "hero": "/assets/img/spring-bulbs-to-plant-in-winter/01-tulips-in-a-sunny-border.webp",
+   "heroAlt": "Tulip bulbs planted in a sunny border for spring colour",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "forcing-bulbs-indoors-winter",
+   "title": "23 Bulbs to Force Indoors This Winter",
+   "metaDescription": "23 bulbs to force indoors this winter — paperwhites, amaryllis, hyacinths and tulips, with chilling hours, forcing vases and bloom timing.",
+   "category": "indoor-plants",
+   "count": 23,
+   "hero": "/assets/img/forcing-bulbs-indoors-winter/01-paperwhites-in-pebbles-and-water.webp",
+   "heroAlt": "Amaryllis and paperwhite bulbs forced indoors in pots and glass vases",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "winter-pruning-guide",
+   "title": "28 Winter Pruning Ideas for a Healthier Garden",
+   "metaDescription": "28 winter pruning ideas for a healthier garden — dormant pruning for fruit trees, roses and shrubs, with clean cuts, sharp tools and frost timing.",
+   "category": "seasonal-planting-guides",
+   "count": 28,
+   "hero": "/assets/img/winter-pruning-guide/01-why-winter-is-the-best-time-to-prune.webp",
+   "heroAlt": "Gardener pruning an apple tree with secateurs in a dormant winter garden",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "feeding-birds-in-winter-garden",
+   "title": "26 Ways to Feed Birds in Your Winter Garden",
+   "metaDescription": "26 ways to feed birds in your winter garden — sunflower hearts, suet, fat balls, mealworms and nyjer seed, plus feeders, water and shelter.",
+   "category": "seasonal-planting-guides",
+   "count": 26,
+   "hero": "/assets/img/feeding-birds-in-winter-garden/01-sunflower-hearts-in-a-tube-feeder.webp",
+   "heroAlt": "Garden birds feeding on sunflower hearts and fat balls in a winter garden",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "winter-sowing-seeds",
+   "title": "30 Winter Sowing Seed Ideas",
+   "metaDescription": "30 winter sowing seed ideas — milk jug greenhouses, cold stratification, hardy annuals and vegetables sown in winter.",
+   "category": "vegetable-gardening",
+   "count": 30,
+   "hero": "/assets/img/winter-sowing-seeds/01-milk-jug-mini-greenhouses.webp",
+   "heroAlt": "Milk jugs used as mini greenhouses for winter sowing seeds",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "seed-starting-indoors-winter",
+   "title": "26 Seeds to Start Indoors This Winter",
+   "metaDescription": "26 seeds to start indoors this winter — tomatoes, chillies, sweet peas and leeks, with grow lights and seed trays for strong seedlings.",
+   "category": "vegetable-gardening",
+   "count": 26,
+   "hero": "/assets/img/seed-starting-indoors-winter/01-a-sunny-windowsill-seed-station.webp",
+   "heroAlt": "Seed trays of young seedlings growing indoors under grow lights",
+   "published": "2026-11-23",
+   "modified": "2026-11-23",
+   "featured": false
+  },
+  {
+   "slug": "february-garden-planning-ideas",
+   "title": "30 February Garden Planning Ideas",
+   "metaDescription": "30 February garden planning ideas — seed orders, sowing calendars, soil tests and pruning deadlines, with last frost date advice.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/february-garden-planning-ideas/01-chase-missing-seed-orders.webp",
+   "heroAlt": "February garden planning notebook with seed packets and a sowing calendar",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "salad-leaves-indoors-winter",
+   "title": "30 Salad Leaves to Grow Indoors This Winter",
+   "metaDescription": "30 salad leaves to grow indoors this winter — lettuce, rocket, spinach, mizuna and cut-and-come-again leaves on a sunny windowsill.",
+   "category": "vegetable-gardening",
+   "count": 30,
+   "hero": "/assets/img/salad-leaves-indoors-winter/01-a-sunny-windowsill-salad-station.webp",
+   "heroAlt": "Salad leaves growing indoors on a sunny windowsill in winter",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "microgreens-indoors-winter",
+   "title": "29 Microgreens to Grow Indoors This Winter",
+   "metaDescription": "29 microgreens to grow indoors this winter — radish, broccoli, pea shoots and sunflower in trays, with misting and harvest tips.",
+   "category": "vegetable-gardening",
+   "count": 29,
+   "hero": "/assets/img/microgreens-indoors-winter/01-radish-microgreens-in-seven-days.webp",
+   "heroAlt": "Microgreen trays with radish, broccoli and pea shoots growing on a windowsill",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "sprouts-indoors-winter",
+   "title": "29 Sprouts to Grow Indoors This Winter",
+   "metaDescription": "29 sprouts to grow indoors this winter — alfalfa, mung bean, lentil and radish in a jar, with soaking, rinsing and food-safety tips.",
+   "category": "vegetable-gardening",
+   "count": 29,
+   "hero": "/assets/img/sprouts-indoors-winter/01-alfalfa-sprouts-in-a-jar.webp",
+   "heroAlt": "Sprout jars with alfalfa, mung bean and lentil sprouts on a kitchen shelf",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "winter-composting-ideas",
+   "title": "30 Winter Composting Ideas",
+   "metaDescription": "30 winter composting ideas to keep your heap alive in the cold — insulation, browns, hot composting, bokashi, wormeries and a spring restart.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/winter-composting-ideas/01-why-compost-slows-down-in-winter.webp",
+   "heroAlt": "A compost heap insulated with straw bales in a winter garden",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "winter-greenhouse-gardening-ideas",
+   "title": "30 Winter Greenhouse Gardening Ideas",
+   "metaDescription": "30 winter greenhouse gardening ideas — insulation, heating, ventilation, watering and what to grow in an unheated or heated greenhouse.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/winter-greenhouse-gardening-ideas/01-how-an-unheated-greenhouse-works-in-winter.webp",
+   "heroAlt": "An unheated greenhouse with winter salads and tender plants under glass",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "cold-frame-gardening-ideas-winter",
+   "title": "30 Cold Frame Gardening Ideas for Winter",
+   "metaDescription": "30 cold frame gardening ideas for winter — build a frame, insulate the lid, ventilate on sunny days, and grow salads and herbs through the cold.",
+   "category": "raised-beds",
+   "count": 30,
+   "hero": "/assets/img/cold-frame-gardening-ideas-winter/01-how-a-cold-frame-works-in-winter.webp",
+   "heroAlt": "A wooden cold frame with a glass lid sheltering winter salads",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "drying-herbs-for-winter",
+   "title": "28 Ways to Dry Herbs for Winter",
+   "metaDescription": "28 ways to dry herbs for winter — air drying, dehydrator and oven methods for basil, mint, rosemary and thyme, plus storage that keeps flavour.",
+   "category": "herb-gardens",
+   "count": 28,
+   "hero": "/assets/img/drying-herbs-for-winter/01-hang-small-bundles-upside-down.webp",
+   "heroAlt": "Herb bundles hanging upside down to dry in a warm kitchen",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "freezing-fresh-herbs",
+   "title": "30 Ways to Freeze Fresh Herbs",
+   "metaDescription": "30 ways to freeze fresh herbs — ice cube trays, olive oil and butter cubes, blanching and vacuum sealing, plus storage that keeps flavour.",
+   "category": "herb-gardens",
+   "count": 30,
+   "hero": "/assets/img/freezing-fresh-herbs/01-freeze-herbs-in-water-ice-cubes.webp",
+   "heroAlt": "Fresh herbs frozen in ice cube trays ready for winter cooking",
+   "published": "2026-11-24",
+   "modified": "2026-11-24",
+   "featured": false
+  },
+  {
+   "slug": "what-to-plant-in-march",
+   "title": "What to Plant in March: 29 Ideas",
+   "metaDescription": "What to plant in March — 29 ideas for vegetables, herbs, flowers, summer bulbs and fruit, with direct sowing, indoor starts and frost tips.",
+   "category": "seasonal-planting-guides",
+   "count": 29,
+   "hero": "/assets/img/what-to-plant-in-march/01-sow-peas-direct-in-march-soil.webp",
+   "heroAlt": "March garden beds with new seedlings and sowing rows",
+   "published": "2026-11-25",
+   "modified": "2026-11-25",
+   "featured": false
+  },
+  {
+   "slug": "what-to-plant-in-december",
+   "title": "30 December Garden Planting Ideas",
+   "metaDescription": "30 December garden planting ideas — what to sow and plant in December by zone: garlic, tulips, pansies, bare-root fruit and winter herbs.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/what-to-plant-in-december/01-last-garlic-cloves-of-the-year.webp",
+   "heroAlt": "Garlic cloves and tulip bulbs ready for planting in December",
+   "published": "2026-11-22",
+   "modified": "2026-11-22",
+   "featured": false
+  },
+  {
+   "slug": "indoor-winter-herb-garden-ideas",
+   "title": "27 Indoor Winter Herb Garden Ideas",
+   "metaDescription": "27 indoor winter herb garden ideas — basil, rosemary, mint and chives on a sunny windowsill, with grow lights, watering and harvesting tips.",
+   "category": "herb-gardens",
+   "count": 27,
+   "hero": "/assets/img/indoor-winter-herb-garden-ideas/01-sunny-windowsill-basil-row.webp",
+   "heroAlt": "Basil plants growing in a row on a sunny kitchen windowsill",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "winter-porch-planter-ideas-after-christmas",
+   "title": "30 Winter Porch Planter Ideas That Last After Christmas",
+   "metaDescription": "30 winter porch planter ideas that last after Christmas — evergreen urns, birch, dogwood, berries, hellebores and frost-proof pots for January and Feb.",
+   "category": "container-gardening",
+   "count": 30,
+   "hero": "/assets/img/winter-porch-planter-ideas-after-christmas/01-refresh-a-christmas-urn-into-a-january-evergreen-planter.webp",
+   "heroAlt": "Snow-dusted evergreen urn with pinecones and trailing ivy by a front door in January",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "terrarium-ideas-tiny-indoor-garden",
+   "title": "30 Terrarium Ideas for a Tiny Indoor Garden",
+   "metaDescription": "30 terrarium ideas for a tiny indoor garden — moss, ferns, fittonia and air plants in glass, with layers, light, watering and care tips.",
+   "category": "indoor-plants",
+   "count": 30,
+   "hero": "/assets/img/terrarium-ideas-tiny-indoor-garden/01-woodland-moss-jar-driftwood.webp",
+   "heroAlt": "Moss terrarium in a glass jar with driftwood, stones and small green plants",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "winter-flowering-plants-january-colour",
+   "title": "30 Winter-Flowering Plants for January Colour",
+   "metaDescription": "30 winter-flowering plants for January colour — hellebores, witch hazel, snowdrops, mahonia, camellia and scented winter shrubs for pollinators.",
+   "category": "flower-beds",
+   "count": 30,
+   "hero": "/assets/img/winter-flowering-plants-january-colour/01-pink-and-white-hellebores-flowering-through-snow.webp",
+   "heroAlt": "Pink and white hellebore flowers blooming above snow-dusted leaves in a January garden",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "indoor-flowering-plants-bloom-winter",
+   "title": "30 Indoor Flowering Plants That Bloom in Winter",
+   "metaDescription": "30 indoor flowering plants that bloom in winter — orchids, cyclamen, kalanchoe, African violets and peace lilies, with light, watering and rebloom tips.",
+   "category": "indoor-plants",
+   "count": 30,
+   "hero": "/assets/img/indoor-flowering-plants-bloom-winter/01-magenta-cyclamen-cool-windowsill.webp",
+   "heroAlt": "Magenta cyclamen flowers above marbled green leaves in a pale pot",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "winter-garden-design-ideas-structure-colour",
+   "title": "30 Winter Garden Design Ideas for Structure & Colour",
+   "metaDescription": "30 winter garden design ideas for structure and colour — evergreen shapes, coloured bark and stems, berries, grasses, paths and focal points.",
+   "category": "flower-beds",
+   "count": 30,
+   "hero": "/assets/img/winter-garden-design-ideas-structure-colour/01-frosted-topiary-shapes-as-the-garden-bones.webp",
+   "heroAlt": "Snow-dusted clipped topiary spirals and cones forming formal winter garden structure beside a path",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "houseplant-cuttings-root-in-water",
+   "title": "30 Houseplant Cuttings to Root in Water",
+   "metaDescription": "30 houseplant cuttings to root in water — pothos, philodendron, monstera, tradescantia and hoya, with node, water-change and potting-up timing.",
+   "category": "indoor-plants",
+   "count": 30,
+   "hero": "/assets/img/houseplant-cuttings-root-in-water/01-propagation-station-cuttings-glass-jars.webp",
+   "heroAlt": "Houseplant cuttings rooting in glass jars on a bright windowsill shelf",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "winter-garden-lighting-ideas-dark-evenings",
+   "title": "30 Winter Garden Lighting Ideas for Dark Evenings",
+   "metaDescription": "30 winter garden lighting ideas for dark evenings — path lights, lanterns, festoon lights, uplighting, solar tips and warm, wildlife-friendly glow.",
+   "category": "flower-beds",
+   "count": 30,
+   "hero": "/assets/img/winter-garden-lighting-ideas-dark-evenings/01-lanterns-along-a-snowy-garden-path.webp",
+   "heroAlt": "Warm candle lanterns lining a snow-covered garden path beneath bare winter trees",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "winter-indoor-plant-care-ideas",
+   "title": "30 Winter Indoor Plant Care Ideas",
+   "metaDescription": "30 winter indoor plant care ideas — watering, light, humidity and pest checks for houseplants, from monstera to ferns, all winter long.",
+   "category": "indoor-plants",
+   "count": 30,
+   "hero": "/assets/img/winter-indoor-plant-care-ideas/01-water-less-and-check-first.webp",
+   "heroAlt": "Houseplants on a bright windowsill in winter with a watering can",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "seed-packet-organiser-ideas-winter-planning",
+   "title": "30 Seed Packet Organiser Ideas for Winter Planning",
+   "metaDescription": "30 seed packet organiser ideas for winter planning — binders, photo boxes, month dividers, seed inventory, viability checks and cool, dry storage.",
+   "category": "seasonal-planting-guides",
+   "count": 30,
+   "hero": "/assets/img/seed-packet-organiser-ideas-winter-planning/01-sort-packets-by-sowing-month-in-a-wooden-crate.webp",
+   "heroAlt": "Seed packets filed behind kraft month dividers in a wooden crate beside a potted plant",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  },
+  {
+   "slug": "raised-bed-winter-garden-ideas",
+   "title": "30 Raised Bed Winter Garden Ideas",
+   "metaDescription": "30 raised bed winter garden ideas to winterize raised beds — compost, cover crops, mulch, cold frames, row cover and hardy winter vegetables.",
+   "category": "raised-beds",
+   "count": 30,
+   "hero": "/assets/img/raised-bed-winter-garden-ideas/01-clear-out-spent-summer-plants.webp",
+   "heroAlt": "Raised beds being cleared of spent summer plants before winter",
+   "published": "2026-12-14",
+   "modified": "2026-12-14",
+   "featured": false
+  }
+ ]
 }
