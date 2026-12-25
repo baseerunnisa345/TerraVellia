@@ -568,6 +568,78 @@
       "published": "2026-12-28",
       "modified": "2026-12-28",
       "featured": false
+    },
+    {
+      "slug": "garden-planning-new-year-ideas",
+      "title": "30 Garden Planning Ideas for the New Year",
+      "metaDescription": "30 garden planning ideas for the new year — seed orders, sowing calendars, crop rotation, soil tests, raised beds and pollinator borders.",
+      "category": "seasonal-planting-guides",
+      "count": 30,
+      "hero": "/assets/img/garden-planning-new-year-ideas/01-sketch-a-fresh-garden-plan.webp",
+      "heroAlt": "Hand sketching a new garden plan on paper with beds and paths",
+      "published": "2026-12-29",
+      "modified": "2026-12-29",
+      "featured": false
+    },
+    {
+      "slug": "winter-houseplant-pest-control",
+      "title": "30 Winter Houseplant Pest Control Ideas",
+      "metaDescription": "30 winter houseplant pest control ideas for spider mites, mealybugs, scale, aphids and fungus gnats — gentle, pet-aware fixes that work indoors.",
+      "category": "indoor-plants",
+      "count": 30,
+      "hero": "/assets/img/winter-houseplant-pest-control/01-check-leaf-undersides.webp",
+      "heroAlt": "Hands holding a magnifying glass over a houseplant leaf to check for pests",
+      "published": "2026-12-29",
+      "modified": "2026-12-29",
+      "featured": false
+    },
+    {
+      "slug": "bare-root-planting-winter",
+      "title": "30 Bare Root Planting Ideas for Winter",
+      "metaDescription": "30 bare root planting ideas for winter — plant dormant roses, fruit trees, berries, hedging and perennials, with soaking, heeling-in and mulching tips.",
+      "category": "seasonal-planting-guides",
+      "count": 30,
+      "hero": "/assets/img/bare-root-planting-winter/01-bare-root-roses-while-dormant.webp",
+      "heroAlt": "Pink roses flowering on a bush planted bare-root while dormant",
+      "published": "2026-12-30",
+      "modified": "2026-12-30",
+      "featured": false
+    },
+    {
+      "slug": "indoor-plant-shelf-styling-winter",
+      "title": "30 Indoor Plant Shelf Styling Ideas for Winter",
+      "metaDescription": "30 indoor plant shelf styling ideas for winter — floating shelves, trailing pothos, succulents, bookshelves, grow lights and cosy houseplant displays.",
+      "category": "indoor-plants",
+      "count": 30,
+      "hero": "/assets/img/indoor-plant-shelf-styling-winter/01-style-a-desk-shelf-wall.webp",
+      "heroAlt": "Houseplants styled on shelves above a wooden desk",
+      "published": "2026-12-30",
+      "modified": "2026-12-30",
+      "featured": false
+    },
+    {
+      "slug": "winter-container-vegetables",
+      "title": "30 Winter Container Vegetable Ideas",
+      "metaDescription": "30 winter container vegetable ideas: kale, chard, pak choi, carrots, garlic, leeks and hardy salad leaves to grow in pots through frost.",
+      "category": "container-gardening",
+      "count": 30,
+      "hero": "/assets/img/winter-container-vegetables/01-kale-in-a-big-frost-proof-pot.webp",
+      "heroAlt": "Curly kale leaves growing in winter",
+      "published": "2026-12-31",
+      "modified": "2026-12-31",
+      "featured": false
+    },
+    {
+      "slug": "succulent-care-winter",
+      "title": "30 Succulent Care Ideas for Winter",
+      "metaDescription": "30 succulent care ideas for winter — bright light, less water, gritty mix, no feeding, mealybug checks and frost protection for healthy rosettes.",
+      "category": "indoor-plants",
+      "count": 30,
+      "hero": "/assets/img/succulent-care-winter/01-move-succulents-to-the-brightest-windowsill.webp",
+      "heroAlt": "Haworthia succulents in a white pot on a bright winter windowsill",
+      "published": "2026-12-31",
+      "modified": "2026-12-31",
+      "featured": false
     }
   ]
 }
