@@ -640,6 +640,102 @@
       "published": "2026-12-31",
       "modified": "2026-12-31",
       "featured": false
+    },
+    {
+      "slug": "january-garden-jobs-checklist",
+      "title": "30 January Garden Jobs Ideas",
+      "metaDescription": "30 January garden jobs ideas — pruning, sowing chillies and sweet peas, mulching, feeding birds, cleaning tools and planning spring.",
+      "category": "seasonal-planting-guides",
+      "count": 30,
+      "hero": "/assets/img/january-garden-jobs-checklist/01-prune-apple-and-pear-trees.webp",
+      "heroAlt": "Gardener pruning a dormant apple tree in a January garden",
+      "published": "2027-01-01",
+      "modified": "2027-01-01",
+      "featured": false
+    },
+    {
+      "slug": "monstera-care-winter",
+      "title": "30 Monstera Care Ideas for Winter",
+      "metaDescription": "30 monstera care ideas for winter — bright light, careful watering, humidity, moss poles, pest checks and fenestrated leaves indoors.",
+      "category": "indoor-plants",
+      "count": 30,
+      "hero": "/assets/img/monstera-care-winter/01-move-monstera-to-brightest-light.webp",
+      "heroAlt": "Monstera plant with fenestrated leaves beside a bright winter window",
+      "published": "2027-01-01",
+      "modified": "2027-01-01",
+      "featured": false
+    },
+    {
+      "slug": "snowdrop-winter-bulb-display-ideas",
+      "title": "30 Snowdrop and Winter Bulb Display Ideas",
+      "metaDescription": "30 snowdrop and winter bulb display ideas — drifts, pots, crocus, winter aconites, iris reticulata, cyclamen, hellebores and paperwhites.",
+      "category": "flower-beds",
+      "count": 30,
+      "hero": "/assets/img/snowdrop-winter-bulb-display-ideas/01-snowdrop-drifts-under-bare-trees.webp",
+      "heroAlt": "Carpet of white snowdrops naturalised under bare winter trees",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "featured": false
+    },
+    {
+      "slug": "chilli-peppers-indoors-january",
+      "title": "30 Chilli Pepper Ideas to Grow Indoors in January",
+      "metaDescription": "30 chilli pepper ideas to grow indoors in January — sow seeds in a propagator, use grow lights, pot on seedlings and choose compact varieties.",
+      "category": "vegetable-gardening",
+      "count": 30,
+      "hero": "/assets/img/chilli-peppers-indoors-january/01-compact-chilli-windowsill.webp",
+      "heroAlt": "Potted chilli plant with ripe red peppers on a bright windowsill",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "featured": false
+    },
+    {
+      "slug": "heated-propagator-seed-starting",
+      "title": "30 Heated Propagator Seed Starting Ideas",
+      "metaDescription": "30 heated propagator seed starting ideas — thermostat temperatures, chillies, peppers, grow lights, damping off and hardening off seedlings.",
+      "category": "seasonal-planting-guides",
+      "count": 30,
+      "hero": "/assets/img/heated-propagator-seed-starting/01-choose-right-heated-propagator-size.webp",
+      "heroAlt": "Heated propagator with clear lid and condensation over seed trays",
+      "published": "2027-01-03",
+      "modified": "2027-01-03",
+      "featured": false
+    },
+    {
+      "slug": "winter-strawberry-plant-care",
+      "title": "30 Winter Strawberry Plant Care Ideas",
+      "metaDescription": "30 winter strawberry plant care ideas — straw mulch, fleece, pots, runners, drainage, netting and protecting early flowers from frost.",
+      "category": "vegetable-gardening",
+      "count": 30,
+      "hero": "/assets/img/winter-strawberry-plant-care/01-mulch-strawberry-crowns-straw.webp",
+      "heroAlt": "Strawberry plants growing through straw mulch in a bed",
+      "published": "2027-01-03",
+      "modified": "2027-01-03",
+      "featured": false
+    },
+    {
+      "slug": "pruning-apple-pear-trees-winter",
+      "title": "30 Winter Pruning Ideas for Apple and Pear Trees",
+      "metaDescription": "30 winter pruning ideas for apple and pear trees — dormant timing, open centres, fruit spurs, espaliers, canker care and clean cuts.",
+      "category": "seasonal-planting-guides",
+      "count": 30,
+      "hero": "/assets/img/pruning-apple-pear-trees-winter/01-prune-apple-pear-trees-while-dormant.webp",
+      "heroAlt": "Snow-covered dormant apple trees in a winter orchard",
+      "published": "2027-01-04",
+      "modified": "2027-01-04",
+      "featured": false
+    },
+    {
+      "slug": "indoor-plant-humidity-winter",
+      "title": "30 Indoor Plant Humidity Ideas for Winter",
+      "metaDescription": "30 indoor plant humidity ideas for winter — humidifiers, pebble trays, grouping, bathroom ferns, hygrometers and brown leaf tip fixes.",
+      "category": "indoor-plants",
+      "count": 30,
+      "hero": "/assets/img/indoor-plant-humidity-winter/01-group-houseplants-together-humidity.webp",
+      "heroAlt": "Houseplants grouped together in pots on a table",
+      "published": "2027-01-04",
+      "modified": "2027-01-04",
+      "featured": false
     }
   ]
 }
